@@ -988,3 +988,6 @@ section.s-mcp[data-at="1"] .bn .now{opacity:1;transform:none;border-color:var(--
 @keyframes xa{0%,17%{opacity:0}21%,38%{opacity:1}42%,100%{opacity:0}}
 @keyframes xz{0%,42%{opacity:0}47%,95%{opacity:1}100%{opacity:0}}
 .xc i b{z-index:2}
+.ct.c4i .r{grid-template-columns:1.5fr 1fr 1fr 1fr}
+.ct.c4i .r>*:not(:first-child){text-align:right;justify-content:flex-end}
+.s-inv .ct .r:not(.th){padding:30px 0!important}
