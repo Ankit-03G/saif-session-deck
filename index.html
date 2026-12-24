@@ -975,6 +975,33 @@ section.s-mcp[data-at="1"] .bn .now{opacity:1;transform:none;border-color:var(--
 .s-cost:not(.s-pm) .ct .r:not(.th){font-size:38px;padding:20px 0}
 .s-cost:not(.s-pm) .ct .r:not(.th) b,.s-cost:not(.s-pm) .ct .r:not(.th) i{font-size:42px}
 
+/* credits expiry animation: one 11 s loop, everything shares it */
+.xt{position:absolute;left:0;right:0;top:0;height:40px;display:grid;grid-template-columns:auto 1fr auto 300px auto;gap:22px;align-items:center;font:500 22px 'JetBrains Mono',monospace;letter-spacing:.06em;text-transform:uppercase;color:#a9a9b6}
+.xt div{position:relative;height:6px;border-radius:3px;background:#2a2a33}.xt i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:3px;background:#fff}
+.xg{position:absolute;left:0;right:0;top:66px;height:520px;display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.xp{position:relative;background:var(--panel);border:2px solid var(--line);border-radius:28px;overflow:hidden;padding:26px 36px}.xp.od{border-color:var(--pink)}
+.xl{display:flex;align-items:center;gap:14px;height:44px;font-size:32px;font-weight:700}.xl img{height:36px}
+.xc{display:grid;grid-template-columns:repeat(8,1fr);gap:16px 12px;margin-top:20px;justify-items:center}
+.xc i{display:block;width:68px;height:68px;border-radius:50%;border:2px dashed #3a3a45;position:relative}
+.xc b{position:absolute;inset:-2px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f0ff9a,#d1fe17 45%,#8fb000);box-shadow:inset 0 0 0 6px rgba(0,0,0,.16)}
+.xp.od .xc b{background:radial-gradient(circle at 35% 30%,#ffb3d0,#ff3d8b 45%,#b81a5a)}
+.xs{position:absolute;left:36px;right:36px;bottom:24px;height:64px}.xs p{position:absolute;left:0;bottom:0;font-size:32px;color:#d2d2da;white-space:nowrap}
+.xs p b{font:400 56px Anton,Impact,sans-serif;text-transform:uppercase;margin-right:10px;color:#fff}.xp.od .xs p b{color:var(--pink)}.xs .z{opacity:0}
+.on .xt div i{animation:xbar 11s linear infinite}.on .xt .n i{animation-name:xbar2}.on .xt .me{animation:xme 11s linear infinite}
+.on .xc .u b{animation:xuse 11s linear infinite;animation-delay:var(--d)}
+.on .hf .k b{animation:xfall 11s cubic-bezier(.5,0,.9,.6) infinite;animation-delay:var(--w)}
+.on .od .k b{animation:xkeep 11s ease-in-out infinite}
+.on .xs .a{animation:xa 11s linear infinite}.on .xs .z{animation:xz 11s linear infinite}
+@keyframes xbar{0%{width:0}27%,96%{width:100%}100%{width:100%;opacity:0}}
+@keyframes xbar2{0%,33%{width:0}48%,96%{width:100%}100%{width:100%;opacity:0}}
+@keyframes xme{0%,26%{color:#a9a9b6}28%,96%{color:#fff}}
+@keyframes xuse{0%,2%{opacity:1;transform:none}5%,96%{opacity:0;transform:scale(.3)}100%{opacity:1;transform:none}}
+@keyframes xfall{0%,28%{opacity:1;transform:none}30%{transform:translateX(5px)}31%{transform:translateX(-5px)}32%{opacity:1;transform:none;filter:none}44%{opacity:.7;filter:grayscale(1)}46%,89%{opacity:0;transform:translate(var(--x),520px) rotate(var(--r)) scale(.5);filter:grayscale(1)}89.1%{opacity:0;transform:none}93%,100%{opacity:1;transform:none}}
+@keyframes xkeep{0%,30%{box-shadow:inset 0 0 0 6px rgba(0,0,0,.16);transform:none}42%{box-shadow:inset 0 0 0 6px rgba(0,0,0,.16),0 0 34px #ff3d8b;transform:scale(1.1)}52%,96%{box-shadow:inset 0 0 0 6px rgba(0,0,0,.16),0 0 18px rgba(255,61,139,.6);transform:none}}
+@keyframes xa{0%,17%{opacity:0}21%,38%{opacity:1}42%,100%{opacity:0}}
+@keyframes xz{0%,42%{opacity:0}47%,95%{opacity:1}100%{opacity:0}}
+.xc i b{z-index:2}
+
 #lb{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;flex-direction:column;gap:12px}
 #lb.on{display:flex}#lb video{max-width:92vw;max-height:86vh;border-radius:12px;background:#000}
 #lb .x{font:12px 'JetBrains Mono',monospace;color:#888;letter-spacing:.08em}
@@ -992,7 +1019,7 @@ section.s-mcp[data-at="1"] .bn .now{opacity:1;transform:none;border-color:var(--
 </div>
 <span class="host">Hosted by <b>Dipta, School of AI Films</b> · presented by <b>Ankit, OpenDirector</b></span>
 <span class="ftag mono">Still from <b>The Rain Confession</b> · made on OpenDirector</span>
-<div class="foot"><span class="mono num"><b>01</b> / 15</span><div class="bar"><i style="width:6.7%"></i></div><span class="mono sect">Intro</span></div><div class="grain"></div></section>
+<div class="foot"><span class="mono num"><b>01</b> / 14</span><div class="bar"><i style="width:7.1%"></i></div><span class="mono sect">Intro</span></div><div class="grain"></div></section>
 
 <section data-i="1" class="s-me"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector × School of AI Films · 24 Dec 2026</span></div>
 <div class="glow" style="left:-100px;top:350px;width:800px;height:600px;background:rgba(255,61,139,.14)"></div>
@@ -1015,7 +1042,7 @@ section.s-mcp[data-at="1"] .bn .now{opacity:1;transform:none;border-color:var(--
   <span class="mono cap">Made on OpenDirector</span>
  </div>
 </div>
-<div class="foot"><span class="mono num"><b>02</b> / 15</span><div class="bar"><i style="width:13.3%"></i></div><span class="mono sect">About</span></div><div class="grain"></div></section>
+<div class="foot"><span class="mono num"><b>02</b> / 14</span><div class="bar"><i style="width:14.3%"></i></div><span class="mono sect">About</span></div><div class="grain"></div></section>
 
 <section data-i="2" class="s-about2"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector × School of AI Films · 24 Dec 2026</span></div>
 <div class="hd"><div><span class="kick">Who we are</span><h2>Built by engineers. <em>Trusted by brands.</em></h2></div></div>
@@ -1047,7 +1074,7 @@ section.s-mcp[data-at="1"] .bn .now{opacity:1;transform:none;border-color:var(--
   <div class="lc"><img class="ic" src="assets/logos/crafto.png" alt="Crafto"><span>Crafto</span></div>
  </div>
 </div>
-<div class="foot"><span class="mono num"><b>03</b> / 15</span><div class="bar"><i style="width:20.0%"></i></div><span class="mono sect">Brands</span></div><div class="grain"></div></section>
+<div class="foot"><span class="mono num"><b>03</b> / 14</span><div class="bar"><i style="width:21.4%"></i></div><span class="mono sect">Brands</span></div><div class="grain"></div></section>
 
 <section data-i="3" class="s-four"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector × School of AI Films · 24 Dec 2026</span></div>
 <div class="glow" style="left:500px;top:420px;width:1000px;height:500px;background:rgba(255,61,139,.12)"></div>
@@ -1060,7 +1087,7 @@ section.s-mcp[data-at="1"] .bn .now{opacity:1;transform:none;border-color:var(--
   <div class="qd q4"><b>04</b><span class="mono">Costing</span><h3>Simple prices, in dollars</h3><p>1 credit = $1 before tax.</p></div>
  </div>
 </div>
-<div class="foot"><span class="mono num"><b>04</b> / 15</span><div class="bar"><i style="width:26.7%"></i></div><span class="mono sect">What is OpenDirector</span></div><div class="grain"></div></section>
+<div class="foot"><span class="mono num"><b>04</b> / 14</span><div class="bar"><i style="width:28.6%"></i></div><span class="mono sect">What is OpenDirector</span></div><div class="grain"></div></section>
 
 <section data-i="4" class="s-models2"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector × School of AI Films · 24 Dec 2026</span></div>
 <div class="glow" style="left:1200px;top:300px;width:700px;height:600px;background:rgba(155,123,242,.14)"></div>
@@ -1073,7 +1100,7 @@ section.s-mcp[data-at="1"] .bn .now{opacity:1;transform:none;border-color:var(--
   <p class="nb">Just like any other platform: <b>come in, use your credits, and generate directly.</b> No need to go to ElevenLabs separately.</p>
  </div>
 </div>
-<div class="foot"><span class="mono num"><b>05</b> / 15</span><div class="bar"><i style="width:33.3%"></i></div><span class="mono sect">Models</span></div><div class="grain"></div></section>
+<div class="foot"><span class="mono num"><b>05</b> / 14</span><div class="bar"><i style="width:35.7%"></i></div><span class="mono sect">Models</span></div><div class="grain"></div></section>
 
 <section data-i="5" class="s-tonight s-wf3"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector × School of AI Films · 24 Dec 2026</span></div>
 <div class="glow" style="left:600px;top:500px;width:900px;height:500px;background:rgba(155,123,242,.12)"></div>
@@ -1086,7 +1113,7 @@ section.s-mcp[data-at="1"] .bn .now{opacity:1;transform:none;border-color:var(--
  </div>
  <p class="after"><b>Plus longer films and series:</b> made inside Claude, with the same characters in every scene.</p>
 </div>
-<div class="foot"><span class="mono num"><b>06</b> / 15</span><div class="bar"><i style="width:40.0%"></i></div><span class="mono sect">Workflows</span></div><div class="grain"></div></section>
+<div class="foot"><span class="mono num"><b>06</b> / 14</span><div class="bar"><i style="width:42.9%"></i></div><span class="mono sect">Workflows</span></div><div class="grain"></div></section>
 
 <section data-i="6" class="s-mcp"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector × School of AI Films · 24 Dec 2026</span></div>
 <div class="glow" style="left:1000px;top:380px;width:900px;height:600px;background:rgba(255,61,139,.14)"></div>
@@ -1102,7 +1129,7 @@ section.s-mcp[data-at="1"] .bn .now{opacity:1;transform:none;border-color:var(--
  </div>
  <p class="howto"><b>How:</b> open <b>MCP Setup</b> in OpenDirector, connect Claude once, then type <b>/od</b> in a new chat.</p>
 </div>
-<div class="foot"><span class="mono num"><b>07</b> / 15</span><div class="bar"><i style="width:46.7%"></i></div><span class="mono sect">Claude & ChatGPT</span></div><div class="grain"></div></section>
+<div class="foot"><span class="mono num"><b>07</b> / 14</span><div class="bar"><i style="width:50.0%"></i></div><span class="mono sect">Claude & ChatGPT</span></div><div class="grain"></div></section>
 
 <section data-i="7" class="s-skill"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector × School of AI Films · 24 Dec 2026</span></div>
 <div class="glow" style="left:-100px;top:300px;width:900px;height:600px;background:rgba(155,123,242,.14)"></div>
@@ -1114,7 +1141,7 @@ section.s-mcp[data-at="1"] .bn .now{opacity:1;transform:none;border-color:var(--
  </div>
  <p class="best">Best for <b>big projects</b>, or when you want to work <b>faster</b>.</p>
 </div>
-<div class="foot"><span class="mono num"><b>08</b> / 15</span><div class="bar"><i style="width:53.3%"></i></div><span class="mono sect">Claude & ChatGPT</span></div><div class="grain"></div></section>
+<div class="foot"><span class="mono num"><b>08</b> / 14</span><div class="bar"><i style="width:57.1%"></i></div><span class="mono sect">Claude & ChatGPT</span></div><div class="grain"></div></section>
 
 <section data-i="8" class="s-rain"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector × School of AI Films · 24 Dec 2026</span></div>
 <div class="glow" style="left:-100px;top:300px;width:900px;height:600px;background:rgba(255,61,139,.14)"></div>
@@ -1129,26 +1156,54 @@ section.s-mcp[data-at="1"] .bn .now{opacity:1;transform:none;border-color:var(--
   <li><h3>Clips, then upscale</h3><p>Seedance 2.5 at 480p, finished in 1080p.</p></li>
  </ol>
 </div>
-<div class="foot"><span class="mono num"><b>09</b> / 15</span><div class="bar"><i style="width:60.0%"></i></div><span class="mono sect">Film example</span></div><div class="grain"></div></section>
+<div class="foot"><span class="mono num"><b>09</b> / 14</span><div class="bar"><i style="width:64.3%"></i></div><span class="mono sect">Film example</span></div><div class="grain"></div></section>
 
-<section><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector × School of AI Films · 24 Dec 2026</span></div><div class="hd"><div><span class="kick">04 · Costing</span><h2>One minute, <em>from about $4</em></h2></div></div><div class="body"><div class="col" style="grid-template-columns:repeat(6,1fr)"><div class="cb lo"><em>$4.15</em><i style="height:84px"></i><b>Seedance 2.6 Flash</b><span>480p, then upscale</span></div><div class="cb lo"><em>$4.24</em><i style="height:86px"></i><b>Omni Flash 1.2</b><span>720p</span></div><div class="cb lo"><em>$4.54</em><i style="height:92px"></i><b>Seedance 2.0 Mini</b><span>720p</span></div><div class="cb lo"><em>$5.27</em><i style="height:107px"></i><b>Seedance 2.5 Flash</b><span>480p, then upscale</span></div><div class="cb "><em>$6.73</em><i style="height:137px"></i><b>Seedance 2.6 Flash</b><span>720p</span></div><div class="cb "><em>$16.70</em><i style="height:340px"></i><b>Seedance 2.6</b><span>720p</span></div></div><p class="fine">One take of each shot, before tax. Every retake adds to it. Pictures, voices and music are extra. In India a credit is ₹112 with GST. Read 23 Dec 2026.</p></div><div class="foot"><span class="mono num"><b>10</b> / 15</span><div class="bar"><i style="width:66.7%"></i></div><span class="mono sect">Costing</span></div><div class="grain"></div></section>
-<section data-i="10" class="s-cost"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector × School of AI Films · 24 Dec 2026</span></div>
+<section data-i="9" class="s-cost"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector × School of AI Films · 24 Dec 2026</span></div>
 <div class="glow" style="left:-150px;top:180px;width:900px;height:500px;background:rgba(255,61,139,.16)"></div>
-<div class="hd"><div><span class="kick">04 · Costing · Seedance 2.5</span><h2>Less than Higgsfield <em>Plus and Ultra.</em></h2></div></div>
+<div class="hd"><div><span class="kick">04 · Costing · Seedance 2.5</span><h2>Less than every <em>monthly Higgsfield plan.</em></h2></div></div>
 <div class="body">
  <div class="ct c5">
-  <div style="grid-template-columns:1.1fr 1fr 1fr 1fr" class="r th"><span>One 10 s clip</span><span>OpenDirector</span><span><img class="hflogo" src="assets/logos/higgsfield.png" alt="">Plus · 4.9¢</span><span><img class="hflogo" src="assets/logos/higgsfield.png" alt="">Ultra · 4.3¢</span></div>
-  <div style="grid-template-columns:1.1fr 1fr 1fr 1fr" class="r"><span>480p</span><b>$1.13</b><i>$1.47</i><i>$1.29</i></div>
-  <div style="grid-template-columns:1.1fr 1fr 1fr 1fr" class="r"><span>720p</span><b>$2.54</b><i>$3.43</i><i>$3.01</i></div>
-  <div style="grid-template-columns:1.1fr 1fr 1fr 1fr" class="r"><span>1080p</span><b>$6.26</b><i>$7.84</i><i>$6.88</i></div>
-  <div style="grid-template-columns:1.1fr 1fr 1fr 1fr" class="r"><span>4K</span><b>$10.05</b><i>$13.72</i><i>$12.04</i></div>
+  <div class="r th"><span>One 10 s clip</span><span>OpenDirector</span><span><img class="hflogo" src="assets/logos/higgsfield.png" alt="">Basic · 7.5¢*</span><span><img class="hflogo" src="assets/logos/higgsfield.png" alt="">Plus · 4.9¢</span><span><img class="hflogo" src="assets/logos/higgsfield.png" alt="">Ultra · 4.3¢</span></div>
+  <div class="r"><span>480p</span><b>$1.13</b><i>$2.25</i><i>$1.47</i><i>$1.29</i></div>
+  <div class="r"><span>720p</span><b>$2.54</b><i>$5.25</i><i>$3.43</i><i>$3.01</i></div>
+  <div class="r"><span>1080p</span><b>$6.26</b><i>$12.00</i><i>$7.84</i><i>$6.88</i></div>
+  <div class="r"><span>4K</span><b>$10.05</b><i>$21.00</i><i>$13.72</i><i>$12.04</i></div>
  </div>
- <div class="save"><span class="mono">You save</span><b>20–27%<small>vs Plus</small></b><b>9–16%<small>vs Ultra</small></b></div>
- <p class="fine">Regular monthly plan prices: Plus $49, Ultra $129. First-month offers and yearly plans are not counted. 1 OpenDirector credit = $1. Before tax, read 24 Dec 2026.</p>
+ <div class="save"><span class="mono">You save</span><b>48–52%<small>vs Basic</small></b><b>20–27%<small>vs Plus</small></b><b>9–16%<small>vs Ultra</small></b></div>
+ <p class="fine">Regular monthly prices: Basic $9, Plus $49, Ultra $129; first-month offers not counted. *Worked out per credit; Higgsfield lists Seedance 2.5 from Plus up. Before tax, 24 Dec 2026.</p>
 </div>
-<div class="foot"><span class="mono num"><b>11</b> / 15</span><div class="bar"><i style="width:73.3%"></i></div><span class="mono sect">Costing</span></div><div class="grain"></div></section>
+<div class="foot"><span class="mono num"><b>10</b> / 14</span><div class="bar"><i style="width:71.4%"></i></div><span class="mono sect">Costing</span></div><div class="grain"></div></section>
 
-<section><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector × School of AI Films · 24 Dec 2026</span></div><div class="hd"><div><span class="kick">04 · Costing · Plan or pay per clip</span><h2>Unused credits <em>cost you more</em></h2></div></div><div class="body"><div class="col" style="grid-template-columns:repeat(4,1fr)"><div class="cb lo"><em>$2.78</em><i style="height:137px"></i><b>OpenDirector</b><span>pay per clip</span></div><div class="cb "><em>$3.44</em><i style="height:170px"></i><b>Use the whole plan</b><span>Higgsfield Ultra</span></div><div class="cb "><em>$4.59</em><i style="height:227px"></i><b>Use three quarters</b><span>Higgsfield Ultra</span></div><div class="cb "><em>$6.88</em><i style="height:340px"></i><b>Use half</b><span>Higgsfield Ultra</span></div></div><p class="fine">One 10-second Seedance 2.6 clip, 720p. Higgsfield Ultra is $129 a month for 3,000 credits, and its monthly credits do not carry over. If you use a full plan every month, a yearly plan can cost less. Before tax, read 23 Dec 2026.</p></div><div class="foot"><span class="mono num"><b>12</b> / 15</span><div class="bar"><i style="width:80.0%"></i></div><span class="mono sect">Costing</span></div><div class="grain"></div></section>
+<section data-i="10" class="s-cost s-pm"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector × School of AI Films · 24 Dec 2026</span></div>
+<div class="hd"><div><span class="kick">04 · Costing · Other models</span><h2>Cheaper on all <em>these top models.</em></h2></div></div>
+<div class="body">
+ <div class="ct c5b">
+  <div class="r th"><span>Model</span><span>One clip</span><span>OpenDirector</span><span><img class="hflogo" src="assets/logos/higgsfield.png" alt="">Ultra · 4.3¢</span><span>You save</span></div>
+  <div class="r"><span>Seedance 2.6</span><span>10 s · 720p</span><b>$2.78</b><i>$3.44</i><em>19%</em></div>
+  <div class="r"><span>Seedance 2.5 Flash</span><span>10 s · 720p</span><b>$1.66</b><i>$2.15</i><em>23%</em></div>
+  
+  <div class="r"><span>MAGI-2</span><span>10 s · 1080p</span><b>$0.96</b><i>$1.08</i><em>11%</em></div>
+  <div class="r"><span>Veo 3.1 Fast</span><span>8 s · 720p · sound</span><b>$1.20</b><i>$1.38</i><em>13%</em></div>
+  <div class="r"><span>Veo 3.1 Lite</span><span>8 s · 720p</span><b>$0.32</b><i>$0.52</i><em>38%</em></div>
+  <div class="r"><span>Gemini Omni Flash 1.2</span><span>10 s · 720p</span><b>$0.71</b><i>$0.97</i><em>27%</em></div>
+  <div class="r"><span>Grok Imagine 1.5</span><span>10 s · 720p</span><b>$1.40</b><i>$1.94</i><em>28%</em></div>
+ </div>
+ <div class="crband"><b>$1 = 1 credit = 100 cents</b><span>Simple credits, priced in dollars. No credit maths.</span></div>
+ <p class="fine">Compared with Ultra, $129 a month for 3,000 credits. Regular prices; offers and yearly plans are not counted. Higgsfield costs less on Kling 4.0 and Wan 3.0. Before tax, read 24 Dec 2026.</p>
+</div>
+<div class="foot"><span class="mono num"><b>11</b> / 14</span><div class="bar"><i style="width:78.6%"></i></div><span class="mono sect">Costing</span></div><div class="grain"></div></section>
+
+<section data-i="11" class="s-exp"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector × School of AI Films · 24 Dec 2026</span></div>
+<div class="hd"><div><span class="kick">04 · Costing · Unused credits</span><h2>Theirs expire. <em>Ours don’t.</em></h2></div></div>
+<div class="body">
+ <div class="xt"><span>Day 1</span><div><i></i><u></u></div><span class="me">Month end</span><div class="n"><i></i></div><span>Next month</span></div>
+ <div class="xg">
+  <div class="xp hf"><div class="xl"><img src="assets/logos/higgsfield.png" alt="">Higgsfield</div><div class="xc"><i class="k" style="--x:-30px;--r:10deg;--w:0.07s"><b></b></i><i class="k" style="--x:11px;--r:190deg;--w:0.11s"><b></b></i><i class="k" style="--x:-73px;--r:-280deg;--w:0.28s"><b></b></i><i class="k" style="--x:-16px;--r:-240deg;--w:0.16s"><b></b></i><i class="k" style="--x:47px;--r:68deg;--w:0.19s"><b></b></i><i class="k" style="--x:-46px;--r:-192deg;--w:0.18s"><b></b></i><i class="k" style="--x:-84px;--r:-34deg;--w:0.56s"><b></b></i><i class="k" style="--x:-41px;--r:-132deg;--w:0.22s"><b></b></i><i class="k" style="--x:70px;--r:81deg;--w:0.06s"><b></b></i><i class="k" style="--x:65px;--r:45deg;--w:0.47s"><b></b></i><i class="k" style="--x:39px;--r:-46deg;--w:0.12s"><b></b></i><i class="k" style="--x:31px;--r:-14deg;--w:0.06s"><b></b></i><i class="k" style="--x:50px;--r:7deg;--w:0.01s"><b></b></i><i class="k" style="--x:-16px;--r:286deg;--w:0.49s"><b></b></i><i class="k" style="--x:-11px;--r:220deg;--w:0.14s"><b></b></i><i class="k" style="--x:18px;--r:-5deg;--w:0.30s"><b></b></i><i class="u" style="--d:0.25s"><b></b></i><i class="u" style="--d:0.38s"><b></b></i><i class="u" style="--d:0.51s"><b></b></i><i class="u" style="--d:0.64s"><b></b></i><i class="u" style="--d:0.77s"><b></b></i><i class="u" style="--d:0.90s"><b></b></i><i class="u" style="--d:1.03s"><b></b></i><i class="u" style="--d:1.16s"><b></b></i><i class="u" style="--d:1.29s"><b></b></i><i class="u" style="--d:1.42s"><b></b></i><i class="u" style="--d:1.55s"><b></b></i><i class="u" style="--d:1.68s"><b></b></i><i class="u" style="--d:1.81s"><b></b></i><i class="u" style="--d:1.94s"><b></b></i><i class="u" style="--d:2.07s"><b></b></i><i class="u" style="--d:2.20s"><b></b></i></div><div class="xs"><p class="a">Half your credits left</p><p class="z"><b>Gone.</b> They don’t carry over.</p></div></div>
+  <div class="xp od"><div class="xl"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><div class="xc"><i class="k" style="--x:-49px;--r:-62deg;--w:0.21s"><b></b></i><i class="k" style="--x:-79px;--r:-217deg;--w:0.03s"><b></b></i><i class="k" style="--x:70px;--r:-13deg;--w:0.36s"><b></b></i><i class="k" style="--x:75px;--r:182deg;--w:0.49s"><b></b></i><i class="k" style="--x:-53px;--r:-100deg;--w:0.05s"><b></b></i><i class="k" style="--x:-39px;--r:151deg;--w:0.19s"><b></b></i><i class="k" style="--x:1px;--r:146deg;--w:0.52s"><b></b></i><i class="k" style="--x:-8px;--r:271deg;--w:0.14s"><b></b></i><i class="k" style="--x:-8px;--r:-197deg;--w:0.59s"><b></b></i><i class="k" style="--x:-32px;--r:-16deg;--w:0.54s"><b></b></i><i class="k" style="--x:67px;--r:-57deg;--w:0.09s"><b></b></i><i class="k" style="--x:-45px;--r:-3deg;--w:0.32s"><b></b></i><i class="k" style="--x:-80px;--r:65deg;--w:0.49s"><b></b></i><i class="k" style="--x:-17px;--r:34deg;--w:0.01s"><b></b></i><i class="k" style="--x:-17px;--r:29deg;--w:0.68s"><b></b></i><i class="k" style="--x:76px;--r:120deg;--w:0.60s"><b></b></i><i class="u" style="--d:0.25s"><b></b></i><i class="u" style="--d:0.38s"><b></b></i><i class="u" style="--d:0.51s"><b></b></i><i class="u" style="--d:0.64s"><b></b></i><i class="u" style="--d:0.77s"><b></b></i><i class="u" style="--d:0.90s"><b></b></i><i class="u" style="--d:1.03s"><b></b></i><i class="u" style="--d:1.16s"><b></b></i><i class="u" style="--d:1.29s"><b></b></i><i class="u" style="--d:1.42s"><b></b></i><i class="u" style="--d:1.55s"><b></b></i><i class="u" style="--d:1.68s"><b></b></i><i class="u" style="--d:1.81s"><b></b></i><i class="u" style="--d:1.94s"><b></b></i><i class="u" style="--d:2.07s"><b></b></i><i class="u" style="--d:2.20s"><b></b></i></div><div class="xs"><p class="a">Half your credits left</p><p class="z"><b>Still yours.</b> Use them next month.</p></div></div>
+ </div>
+ <p class="fine">Example: half of the credits used in the month. On Higgsfield, unused monthly plan credits do not carry over.</p>
+</div>
+<div class="foot"><span class="mono num"><b>12</b> / 14</span><div class="bar"><i style="width:85.7%"></i></div><span class="mono sect">Costing</span></div><div class="grain"></div></section>
 <section data-i="12" class="s-credits"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector × School of AI Films · 24 Dec 2026</span></div>
 <div class="hd"><div><span class="kick">04 · Costing · Side by side</span><h2>Simple credits. <em>No plan maths.</em></h2></div></div>
 <div class="body">
@@ -1160,22 +1215,9 @@ section.s-mcp[data-at="1"] .bn .now{opacity:1;transform:none;border-color:var(--
  </div>
  <p class="fine">Screenshots taken 14 Dec 2026. Higgsfield shows first-month sale prices ($39 and $79); they renew at $49 and $129.</p>
 </div>
-<div class="foot"><span class="mono num"><b>13</b> / 15</span><div class="bar"><i style="width:86.7%"></i></div><span class="mono sect">Costing</span></div><div class="grain"></div></section>
+<div class="foot"><span class="mono num"><b>13</b> / 14</span><div class="bar"><i style="width:92.9%"></i></div><span class="mono sect">Costing</span></div><div class="grain"></div></section>
 
-<section data-i="13" class="s-qa"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector × School of AI Films · 24 Dec 2026</span></div>
-<div class="glow" style="left:500px;top:420px;width:1000px;height:500px;background:rgba(155,123,242,.14)"></div>
-<div class="hd"><div><span class="kick">Your questions</span><h2>What filmmakers <em>ask us.</em></h2></div></div>
-<div class="body"><div class="qg">
-  <div><h3>Does lip sync work?</h3><p>Yes. Give Seedance your recorded line.</p></div>
-  <div><h3>Many people talking in one frame?</h3><p>Hard. Give each speaker their own shot.</p></div>
-  <div><h3>Is 480p good enough?</h3><p>For drama, yes. Upscale at the end.</p></div>
-  <div><h3>720p or 1080p?</h3><p>720p, then upscale. 1080p for hero shots.</p></div>
-  <div><h3>Can I make long 16:9 films?</h3><p>Yes, shot by shot, with the same cast.</p></div>
-  <div><h3>I know Higgsfield with Claude. Is this new?</h3><p>Same idea. /od also plans and edits.</p></div>
-</div></div>
-<div class="foot"><span class="mono num"><b>14</b> / 15</span><div class="bar"><i style="width:93.3%"></i></div><span class="mono sect">Your questions</span></div><div class="grain"></div></section>
-
-<section data-i="14" class="s-start s-start2"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector × School of AI Films · 24 Dec 2026</span></div>
+<section data-i="13" class="s-start s-start2"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector × School of AI Films · 24 Dec 2026</span></div>
 <div class="glow" style="left:1250px;top:200px;width:700px;height:700px;background:rgba(255,61,139,.16)"></div>
 <div class="hd"><div><span class="kick">Get started</span><h2>Start making <em>today.</em></h2></div></div>
 <div class="body">
@@ -1192,7 +1234,7 @@ section.s-mcp[data-at="1"] .bn .now{opacity:1;transform:none;border-color:var(--
   <ol><li>Sign up at opendirector.co.</li><li>Make one 16:9 picture: the first frame of your film.</li><li>Turn it into a 5-second clip: Seedance 2.5 Flash, 480p, about $0.37.</li><li>Connect Claude, type /od and paste your script.</li></ol>
  </div>
 </div>
-<div class="foot"><span class="mono num"><b>15</b> / 15</span><div class="bar"><i style="width:100.0%"></i></div><span class="mono sect">Get started</span></div><div class="grain"></div></section>
+<div class="foot"><span class="mono num"><b>14</b> / 14</span><div class="bar"><i style="width:100.0%"></i></div><span class="mono sect">Get started</span></div><div class="grain"></div></section>
 
 </div>
 <div id="lb"><video controls playsinline></video><span class="x">Esc / click outside to close</span></div>

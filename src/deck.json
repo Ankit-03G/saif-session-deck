@@ -11,11 +11,10 @@
   "mcp",
   "skill",
   "rain",
-  "minute",
   "price",
+  "permodel",
   "expiry",
   "credits",
-  "qa",
   "start"
  ],
  "sections": [
@@ -53,11 +52,7 @@
   },
   {
    "name": "Costing",
-   "start": "minute"
-  },
-  {
-   "name": "Your questions",
-   "start": "qa"
+   "start": "price"
   },
   {
    "name": "Get started",

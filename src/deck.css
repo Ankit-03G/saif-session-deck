@@ -961,3 +961,30 @@ section.s-mcp[data-at="1"] .bn .now{opacity:1;transform:none;border-color:var(--
 .s-cost .fine{font-size:20px!important;white-space:nowrap;max-width:none}
 .s-cost:not(.s-pm) .ct .r:not(.th){font-size:38px;padding:20px 0}
 .s-cost:not(.s-pm) .ct .r:not(.th) b,.s-cost:not(.s-pm) .ct .r:not(.th) i{font-size:42px}
+
+/* credits expiry animation: one 11 s loop, everything shares it */
+.xt{position:absolute;left:0;right:0;top:0;height:40px;display:grid;grid-template-columns:auto 1fr auto 300px auto;gap:22px;align-items:center;font:500 22px 'JetBrains Mono',monospace;letter-spacing:.06em;text-transform:uppercase;color:#a9a9b6}
+.xt div{position:relative;height:6px;border-radius:3px;background:#2a2a33}.xt i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:3px;background:#fff}
+.xg{position:absolute;left:0;right:0;top:66px;height:520px;display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.xp{position:relative;background:var(--panel);border:2px solid var(--line);border-radius:28px;overflow:hidden;padding:26px 36px}.xp.od{border-color:var(--pink)}
+.xl{display:flex;align-items:center;gap:14px;height:44px;font-size:32px;font-weight:700}.xl img{height:36px}
+.xc{display:grid;grid-template-columns:repeat(8,1fr);gap:16px 12px;margin-top:20px;justify-items:center}
+.xc i{display:block;width:68px;height:68px;border-radius:50%;border:2px dashed #3a3a45;position:relative}
+.xc b{position:absolute;inset:-2px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f0ff9a,#d1fe17 45%,#8fb000);box-shadow:inset 0 0 0 6px rgba(0,0,0,.16)}
+.xp.od .xc b{background:radial-gradient(circle at 35% 30%,#ffb3d0,#ff3d8b 45%,#b81a5a)}
+.xs{position:absolute;left:36px;right:36px;bottom:24px;height:64px}.xs p{position:absolute;left:0;bottom:0;font-size:32px;color:#d2d2da;white-space:nowrap}
+.xs p b{font:400 56px Anton,Impact,sans-serif;text-transform:uppercase;margin-right:10px;color:#fff}.xp.od .xs p b{color:var(--pink)}.xs .z{opacity:0}
+.on .xt div i{animation:xbar 11s linear infinite}.on .xt .n i{animation-name:xbar2}.on .xt .me{animation:xme 11s linear infinite}
+.on .xc .u b{animation:xuse 11s linear infinite;animation-delay:var(--d)}
+.on .hf .k b{animation:xfall 11s cubic-bezier(.5,0,.9,.6) infinite;animation-delay:var(--w)}
+.on .od .k b{animation:xkeep 11s ease-in-out infinite}
+.on .xs .a{animation:xa 11s linear infinite}.on .xs .z{animation:xz 11s linear infinite}
+@keyframes xbar{0%{width:0}27%,96%{width:100%}100%{width:100%;opacity:0}}
+@keyframes xbar2{0%,33%{width:0}48%,96%{width:100%}100%{width:100%;opacity:0}}
+@keyframes xme{0%,26%{color:#a9a9b6}28%,96%{color:#fff}}
+@keyframes xuse{0%,2%{opacity:1;transform:none}5%,96%{opacity:0;transform:scale(.3)}100%{opacity:1;transform:none}}
+@keyframes xfall{0%,28%{opacity:1;transform:none}30%{transform:translateX(5px)}31%{transform:translateX(-5px)}32%{opacity:1;transform:none;filter:none}44%{opacity:.7;filter:grayscale(1)}46%,89%{opacity:0;transform:translate(var(--x),520px) rotate(var(--r)) scale(.5);filter:grayscale(1)}89.1%{opacity:0;transform:none}93%,100%{opacity:1;transform:none}}
+@keyframes xkeep{0%,30%{box-shadow:inset 0 0 0 6px rgba(0,0,0,.16);transform:none}42%{box-shadow:inset 0 0 0 6px rgba(0,0,0,.16),0 0 34px #ff3d8b;transform:scale(1.1)}52%,96%{box-shadow:inset 0 0 0 6px rgba(0,0,0,.16),0 0 18px rgba(255,61,139,.6);transform:none}}
+@keyframes xa{0%,17%{opacity:0}21%,38%{opacity:1}42%,100%{opacity:0}}
+@keyframes xz{0%,42%{opacity:0}47%,95%{opacity:1}100%{opacity:0}}
+.xc i b{z-index:2}
