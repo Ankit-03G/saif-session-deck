@@ -956,3 +956,8 @@ section.s-mcp[data-at="1"] .bn .now{opacity:1;transform:none;border-color:var(--
 .fine{font-size:24px!important}.br{grid-template-columns:250px 1fr}.m3{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}.m3 img{width:100%;height:380px;object-fit:cover;object-position:50% 25%;border-radius:22px;display:block}.m3 h3{font:400 52px Anton,Impact,sans-serif;text-transform:uppercase;color:#fff;margin:26px 0 8px}.m3 p{font-size:32px;color:#c9c9d3}
 .s-qa .qg p,.s-demo .dm p,.s-wf3 .run p,.s-four .qd p{font-size:30px}.s-qa .qg h3{font-size:36px}
 .s-four .qd,.s-mcp .bn .now,.s-mcp .arr{opacity:1!important;transform:none!important}.s-mcp .bn .now{border-color:var(--pink)}.m3>div:nth-child(2) img{object-position:50% 29%}.m3>div:nth-child(3) img{object-position:50% 39%}
+
+/* 24 Dec: comparison slides from the 14 Dec session */
+.s-cost .fine{font-size:20px!important;white-space:nowrap;max-width:none}
+.s-cost:not(.s-pm) .ct .r:not(.th){font-size:38px;padding:20px 0}
+.s-cost:not(.s-pm) .ct .r:not(.th) b,.s-cost:not(.s-pm) .ct .r:not(.th) i{font-size:42px}
